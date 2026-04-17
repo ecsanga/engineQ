@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="referrer" content="no-referrer">
+    <title>DorkIndex</title>
+    <link rel="icon" type="image/png" href="dorkindexicon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <script>
+        // Remove index.html from URL for clean URLs on GitHub Pages
+        if (window.location.pathname.endsWith('/index.html')) {
+            window.history.replaceState(null, '', window.location.pathname.replace('/index.html', '/'));
+        }
+    </script>
+    
+    <div class="container">
+        <h1><img src="dorkindexicon.png" alt="engineQ" class="logo"> engineQ</h1>
+        
+        <div class="credits">
+            <p class="author-links">
+                Created by @dr3amy | 
+                <a href="https://www.linkedin.com/in/ericksanga/" target="_blank" rel="noopener noreferrer">LinkedIn</a> | 
+                <a href="https://ecsanga.netlify.app/" target="_blank" rel="noopener noreferrer">Website</a> | 
+                <a href="https://github.com/ecsanga" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+        </div>
+        
+        <div class="input-section">
+            <label for="domainInput">Enter a domain:</label>
+            <div class="input-wrapper">
+                <input type="text" id="domainInput" placeholder="example.com">
+                <button id="clearBtn" class="clear-btn" title="Clear input">✕</button>
+            </div>
+            <p class="hint">For multiple domains, separate by comma. e.g., sanga1.com, sanga2.com</p>
+        </div>
+
+        <div class="engine-tabs">
+            <button class="engine-tab active" data-engine="google">Google</button>
+            <button class="engine-tab" data-engine="bing">Bing</button>
+            <button class="engine-tab" data-engine="duckduckgo">DuckDuckGo</button>
+            <button class="engine-tab" data-engine="yandex">Yandex</button>
+            <button class="engine-tab" data-engine="brave">Brave</button>
+            <button class="engine-tab" data-engine="baidu">Baidu</button>
+            <button class="engine-tab" data-engine="mojeek">Mojeek</button>
+        </div>
+
+        <div id="dorksList" class="dorks-list">
+            <!-- Dynamically populated -->
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
